@@ -142,12 +142,9 @@ STATIC_ROOT = os.path.join(BASE_DIR, 'static')
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 # Default primary key field type
-# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
+# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-fiel
 
 
-# settings.py
-PAYSTACK_PUBLIC_KEY = 'pk_live_a7575e03655f155f401beffdc73d044844af13e3'
-PAYSTACK_SECRET_KEY = 'sk_live_55defb080c4cd9aa1ca6022c4b638b72bf76acbf'
 
 
 
