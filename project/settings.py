@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-0yi5h2m77*nso1#tpvq#*&w4ebj*(_h5$szxx0hc7($7xzp*^^
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ['ledorbright.online']
+ALLOWED_HOSTS = ['www.ledorbright.online']
 
 # Application definition
 
