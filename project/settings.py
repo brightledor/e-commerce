@@ -34,11 +34,7 @@ CSRF_TRUSTED_ORIGINS=["https://ledorbright.online","https://www.ledorbright.onli
 CSRF_COOKIE_SECURE = True
 SESSION_COOKIE_SECURE=True
 
-E=True
-CURE=True
 
-NLY = True
-TPONLY=True
 # Application definition
 
 INSTALLED_APPS = [
