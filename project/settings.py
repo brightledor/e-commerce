@@ -26,8 +26,8 @@ SECRET_KEY = 'django-insecure-0yi5h2m77*nso1#tpvq#*&w4ebj*(_h5$szxx0hc7($7xzp*^^
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['www.ledorbright.online']
-CSRF_TRUSTED_ORIGINS=['www.ledorbright.online', 'www.ledorbright.online']
+ALLOWED_HOSTS = ['ledorbright.online',"www.ledorbright.online",".onrender.com","localhost","127.0.0.1",]
+CSRF_TRUSTED_ORIGINS=['https://ledorbright.online', 'https://www.ledorbright.online']
 
 # Application definition
 
