@@ -29,6 +29,13 @@ DEBUG = True
 ALLOWED_HOSTS =os.environ.get('ALLOWED_HOSTS','localhost,127.0.0.1').split('www.ledorbright.online')
 
 CSRF_TRUSTED_ORIGINS=["https://ledorbright.online","https://www.ledorbright.online",]
+
+SECURE_PROXY_SSL_HEADER=("HTTP_X_FORWARDED_PROTO","https")
+CSRF_COOKIE_SECURE = True
+SESSION_COOKIE_SECURE=True
+
+CSRF_COOKIE_HTTPONLY = True
+SESSION_COOKIE_HTTPONLY=True
 # Application definition
 
 INSTALLED_APPS = [
